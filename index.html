@@ -12,13 +12,19 @@
 
     <title>Riya Suryajeet Londhe | Psychology & Wellness</title>
 
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
 
+    <!-- Icons -->
     <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
 
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+
+    <!-- Main CSS -->
     <link rel="stylesheet" href="main.css">
 </head>
 
@@ -181,48 +187,58 @@
                 <span class="section__subtitle">Anonymous feedback from those we've helped</span>
             </div>
 
-            <div class="reviews__grid">
-                <div class="review-card">
-                    <div class="review-header">
-                        <div class="review-avatar"><i class="ri-user-4-fill"></i></div>
-                        <div class="review-info">
-                            <h3 class="review-name">Parent of a 7-year-old</h3>
-                            <div class="review-stars">
-                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            <!-- Swiper Container -->
+            <div class="swiper testimonial-swiper">
+                <div class="swiper-wrapper">
+                    
+                    <!-- Slide 1 -->
+                    <div class="swiper-slide review-card">
+                        <div class="review-header">
+                            <div class="review-avatar"><i class="ri-user-4-fill"></i></div>
+                            <div class="review-info">
+                                <h3 class="review-name">Parent of a 7-year-old</h3>
+                                <div class="review-stars">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                </div>
                             </div>
                         </div>
+                        <p class="review-text">"The parenting coaching sessions completely changed our home dynamic. We finally have tools to manage tantrums without losing our cool. Truly grateful!"</p>
+                        <i class="ri-double-quotes-r review-icon"></i>
                     </div>
-                    <p class="review-text">"The parenting coaching sessions completely changed our home dynamic. We finally have tools to manage tantrums without losing our cool. Truly grateful!"</p>
-                    <i class="ri-double-quotes-r review-icon"></i>
-                </div>
 
-                <div class="review-card">
-                    <div class="review-header">
-                        <div class="review-avatar"><i class="ri-user-smile-fill"></i></div>
-                        <div class="review-info">
-                            <h3 class="review-name">Young Adult Professional</h3>
-                            <div class="review-stars">
-                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    <!-- Slide 2 -->
+                    <div class="swiper-slide review-card">
+                        <div class="review-header">
+                            <div class="review-avatar"><i class="ri-user-smile-fill"></i></div>
+                            <div class="review-info">
+                                <h3 class="review-name">Young Adult Professional</h3>
+                                <div class="review-stars">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                </div>
                             </div>
                         </div>
+                        <p class="review-text">"Therapy provided me with a safe space to untangle my anxiety. Riya's approach is warm, patient, and incredibly insightful. I feel like myself again."</p>
+                        <i class="ri-double-quotes-r review-icon"></i>
                     </div>
-                    <p class="review-text">"Therapy provided me with a safe space to untangle my anxiety. Riya's approach is warm, patient, and incredibly insightful. I feel like myself again."</p>
-                    <i class="ri-double-quotes-r review-icon"></i>
-                </div>
 
-                <div class="review-card">
-                    <div class="review-header">
-                        <div class="review-avatar"><i class="ri-group-fill"></i></div>
-                        <div class="review-info">
-                            <h3 class="review-name">Family Counseling Client</h3>
-                            <div class="review-stars">
-                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                    <!-- Slide 3 -->
+                    <div class="swiper-slide review-card">
+                        <div class="review-header">
+                            <div class="review-avatar"><i class="ri-group-fill"></i></div>
+                            <div class="review-info">
+                                <h3 class="review-name">Family Counseling Client</h3>
+                                <div class="review-stars">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                                </div>
                             </div>
                         </div>
+                        <p class="review-text">"The behavioral specialization techniques we learned for our teenage son were a lifesaver. We now understand him better and communicate effectively."</p>
+                        <i class="ri-double-quotes-r review-icon"></i>
                     </div>
-                    <p class="review-text">"The behavioral specialization techniques we learned for our teenage son were a lifesaver. We now understand him better and communicate effectively."</p>
-                    <i class="ri-double-quotes-r review-icon"></i>
+
                 </div>
+                <!-- Add Pagination Dots -->
+                <div class="swiper-pagination"></div>
             </div>
         </div>
     </section>
@@ -267,12 +283,12 @@
                 <h4 class="footer__title">Connect & Grow</h4>
                 <ul class="footer__social-list">
                     <li class="footer__social-item">
-                        <a href="mailto:shjz.dev@gmail.com" target="_blank" class="footer__social-link">
+                        <a href="mailto:riyabagade301999@gmail.com" target="_blank" class="footer__social-link">
                             <i class="fa-regular fa-envelope"></i>
                         </a>
                     </li>
                     <li class="footer__social-item">
-                        <a href="#" target="_blank" class="footer__social-link">
+                        <a href="https://wa.link/5sua9b" target="_blank" class="footer__social-link">
                             <i class="fa-brands fa-whatsapp"></i>
                         </a>
                     </li>
@@ -289,11 +305,13 @@
                 </ul>
             </div>
         </div>
-        <p class="footer__copyright">&copy; <span id="year">2026</span> Riya Suryajeet Londhe. All Rights Reserved</p>
+        <p class="footer__copyright">&copy; <span id="year"></span> Riya Suryajeet Londhe. All Rights Reserved</p>
     </div>
 </footer>
 
 <script src="https://unpkg.com/scrollreveal"></script>
+<!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
 <script src="assets/js/main.js"></script>
 
 </body>

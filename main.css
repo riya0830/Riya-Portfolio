@@ -1,10 +1,10 @@
 /*==================== GOOGLE FONTS & VARIABLES ====================*/
 :root {
     /* Teal Theme Psychology Color Palette */
-    --color-primary: #92cdc6; /* Teal color from your screenshot */
-    --color-primary-dark: #7cbab3; /* Slightly darker teal for hover states */
-    --color-primary-light: #e6f3f1; /* Very light teal for subtle backgrounds */
-    --color-hero-bg: #92cdc6; /* Teal background for hero */
+    --color-primary: #92cdc6; 
+    --color-primary-dark: #7cbab3; 
+    --color-primary-light: #e6f3f1; 
+    --color-hero-bg: #92cdc6; 
 
     --color-bg-primary: #ffffff;
     --color-bg-secondary: #f8fafc;
@@ -155,7 +155,7 @@ img { max-width: 100%; display: block; }
 .nav__link:hover::after { width: 100%; }
 .nav__toggle { display: none; font-size: 2.8rem; color: var(--color-heading); cursor: pointer; }
 
-/*==================== NEW HERO BANNER ====================*/
+/*==================== HERO BANNER ====================*/
 .hero-banner {
     background-color: var(--color-hero-bg);
     background-image: linear-gradient(rgba(255, 255, 255, 0.15) 1px, transparent 1px),
@@ -183,10 +183,17 @@ img { max-width: 100%; display: block; }
 .hero-banner__img {
     max-width: 100%;
     height: auto;
-    max-height: 700px;
+    max-height: 900px; /* Increased from 700px to make it much taller */
     object-fit: contain;
     display: block;
     filter: drop-shadow(0 20px 30px rgba(0,0,0,0.15));
+    animation: floatImage 4s ease-in-out infinite;
+}
+
+@keyframes floatImage {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+    100% { transform: translateY(0); }
 }
 
 .hero-banner__content {
@@ -297,9 +304,34 @@ img { max-width: 100%; display: block; }
 .service__title { font-size: 2rem; margin-bottom: 1.5rem; }
 .service__desc { color: var(--color-text); font-size: 1.5rem; }
 
-/*==================== TESTIMONIALS ====================*/
+/*==================== TESTIMONIALS (SWIPER) ====================*/
 .testimonials { background-color: var(--color-bg-secondary); }
-.reviews__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 3rem; }
+
+.testimonial-swiper {
+    padding-bottom: 5rem;
+    overflow: hidden; 
+}
+
+.testimonial-swiper .swiper-slide {
+    height: auto;
+}
+
+.testimonial-swiper .review-card {
+    height: 100%;
+}
+
+.swiper-pagination-bullet {
+    background-color: var(--color-text-light);
+    opacity: 0.5;
+    transition: var(--transition);
+}
+
+.swiper-pagination-bullet-active {
+    background-color: var(--color-primary);
+    opacity: 1;
+    transform: scale(1.3);
+}
+
 .review-card {
     background: var(--color-white);
     padding: 3rem;
@@ -395,8 +427,8 @@ img { max-width: 100%; display: block; }
     .nav__menu { display: block; }
     .nav__toggle { display: none; }
     
-    .hero-banner__container {
-        grid-template-columns: 4.5fr 5.5fr; /* Gives the image a little more width */
+.hero-banner__container {
+        grid-template-columns: 5fr 5fr; /* Gives the image half the screen width */
         gap: 4rem;
         padding-top: 5rem;
     }
