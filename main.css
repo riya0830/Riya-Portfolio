@@ -158,6 +158,44 @@ img {
     color: var(--color-white);
 }
 
+/* --- HERO BANNER TITLE STYLING --- */
+.hero-banner__title {
+    font-size: 2.2rem;
+    color: var(--color-heading);
+    line-height: 1.2;
+    margin-bottom: 1.5rem;
+}
+
+.hero-banner__brand {
+    font-size: 4.5rem;
+    font-weight: 800;
+    line-height: 1.1;
+    background: linear-gradient(90deg, #2b5876 0%, #4e4376 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    display: inline-block;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+}
+
+.hero-banner__sub-brand {
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: #4e4376;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+@media screen and (max-width: 768px) {
+    .hero-banner__brand {
+        font-size: 3.2rem;
+    }
+
+    .hero-banner__sub-brand {
+        font-size: 1.4rem;
+    }
+}
+
 /*==================== HEADER ====================*/
 .header {
     background-color: rgba(255, 255, 255, 0.95);
@@ -177,33 +215,42 @@ img {
     box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
 }
 
+/* --- MAIN NAV CONTAINER --- */
 .nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    height: 100%;
+    /* Vertically centers everything */
+    height: 90px;
 }
 
 .nav__brand {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    /* Spacing between logo and text */
     font-size: 2.2rem;
     font-weight: var(--fw-extrabold);
     color: var(--color-hero-bg);
-    display: flex;
-    align-items: center;
-    gap: 0.8rem;
     font-family: var(--ff-mont);
-}
-
-.nav__brand i {
-    font-size: 2.8rem;
 }
 
 .nav__brand span {
     color: var(--color-heading);
 }
 
+/* --- BRAND LOGO STYLING --- */
+.nav__logo-img {
+    width: 65px;
+    /* Increased desktop size */
+    height: auto;
+    object-fit: contain;
+}
+
 .nav__list {
     display: flex;
+    align-items: center;
+    /* Centers the navigation links */
     column-gap: 4rem;
 }
 
@@ -266,7 +313,6 @@ img {
     max-width: 100%;
     height: auto;
     max-height: 900px;
-    /* Increased from 700px to make it much taller */
     object-fit: contain;
     display: block;
     filter: drop-shadow(0 20px 30px rgba(0, 0, 0, 0.15));
@@ -354,13 +400,11 @@ img {
 .team__container {
     display: flex;
     flex-direction: column;
-    /* On mobile: Founder is on top, Co-founders below */
     align-items: center;
     justify-content: center;
     gap: 3rem;
 }
 
-/* Desktop & Tablet Layout */
 @media screen and (min-width: 968px) {
     .team__container {
         flex-direction: row;
@@ -368,7 +412,6 @@ img {
         gap: 2.5rem;
     }
 
-    /* This automatically puts the Main Founder in the center! */
     .team__card--main {
         order: 2;
     }
@@ -434,7 +477,6 @@ img {
     letter-spacing: 1px;
 }
 
-/* --- MAIN FOUNDER SIZING --- */
 .team__card--main {
     max-width: 380px;
     border-top: 5px solid var(--color-primary);
@@ -442,7 +484,6 @@ img {
 
 .team__card--main .team__img-box {
     aspect-ratio: 4 / 5;
-    /* Professional portrait size */
 }
 
 .team__card--main .team__name {
@@ -453,25 +494,20 @@ img {
     font-size: 1.3rem;
 }
 
-/* --- CO-FOUNDER SIZING --- */
 .team__card--sub {
     max-width: 330px;
-    /* Increased size so they are only slightly smaller */
 }
 
 .team__card--sub .team__img-box {
     aspect-ratio: 4 / 5;
-    /* Matched the portrait ratio so the images line up beautifully */
 }
 
 .team__card--sub .team__name {
     font-size: 1.9rem;
-    /* Increased text size to match new box size */
 }
 
 .team__card--sub .team__role {
     font-size: 1.2rem;
-    /* Increased text size */
 }
 
 /*==================== ABOUT ====================*/
@@ -683,12 +719,10 @@ img {
     gap: 3rem;
 }
 
-/* Left Side: Map Decoration */
 .location__map-container {
     width: 100%;
     height: 100%;
     min-height: 450px;
-    /* Gives a good base size for mobile screens */
     border-radius: 24px;
     overflow: hidden;
     box-shadow: var(--box-shadow);
@@ -709,10 +743,8 @@ img {
     display: block;
 }
 
-/* Right Side: Address Card Decoration */
 .location__info {
     height: 100%;
-    /* Ensures the wrapper fills the grid space */
 }
 
 .location__info-card {
@@ -722,7 +754,6 @@ img {
     box-shadow: var(--box-shadow);
     border-top: 5px solid var(--color-primary);
     height: 100%;
-    /* Stretches to exactly match the map's height */
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -783,13 +814,10 @@ img {
     margin: 0;
 }
 
-/* Desktop Grid Updates */
 @media screen and (min-width: 968px) {
     .location__wrapper {
         grid-template-columns: 1fr 1fr;
-        /* Forces equal width (50% each) */
         align-items: stretch;
-        /* Forces equal height */
     }
 }
 
@@ -925,7 +953,6 @@ img {
 
     .hero-banner__container {
         grid-template-columns: 5fr 5fr;
-        /* Gives the image half the screen width */
         gap: 4rem;
         padding-top: 5rem;
     }
@@ -1010,5 +1037,10 @@ img {
 
     .nav__link:hover {
         color: var(--color-primary);
+    }
+
+    /* Responsive Logo for smaller screens */
+    .nav__logo-img {
+        width: 50px;
     }
 }
